@@ -29,7 +29,7 @@ The application uses local storage to keep financial data on the user's device.
 
 ## Screenshots
 
-Add screenshots of the application.
+![Home page](assets/screenshots/home1.jpg)
 
 ## Technologies
 

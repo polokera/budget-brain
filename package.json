@@ -30,7 +30,8 @@
     "react-native-select-dropdown": "^4.0.1",
     "react-native-sqlite-storage": "^6.0.1",
     "@expo/vector-icons": "^14.1.0",
-    "expo-asset": "~11.1.7"
+    "expo-asset": "~11.1.7",
+    "expo-dev-client": "~5.2.4"
   },
   "private": true
 }
